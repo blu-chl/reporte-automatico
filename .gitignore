@@ -1,0 +1,8 @@
+*.pdf
+*.xlsx
+!datos_ejemplo_muestra.xlsx
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
